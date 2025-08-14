@@ -1,10 +1,5 @@
 #!/bin/bash
 
-# E2B Desktop Sandbox Setup Script
-#
-# This script contains the commands to create a computer use sandbox on E2B.
-# Converted from payload.dockerfile
-
 set -e  # Exit on any error
 
 # Environment variables
@@ -13,8 +8,6 @@ export DEBIAN_PRIORITY=high
 export PIP_DEFAULT_TIMEOUT=100
 export PIP_DISABLE_PIP_VERSION_CHECK=1
 export PIP_NO_CACHE_DIR=1
-
-echo "Setting up E2B Desktop Sandbox..."
 
 # Desktop environment setup
 echo "Installing desktop environment..."
@@ -67,5 +60,3 @@ apt-get install -y \
     firefox-esr \
     gedit \
     pcmanfm
-
-echo "E2B Desktop Sandbox setup complete!"
