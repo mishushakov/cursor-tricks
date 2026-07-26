@@ -23,6 +23,3 @@ sleep 2
 # Start noVNC server
 cd /opt/noVNC/utils && ./novnc_proxy --vnc localhost:5900 --listen 6080 --web /opt/noVNC --heartbeat 30 &
 sleep 2
-
-# Start the FastAPI server
-cd api && uvicorn main:app --host 0.0.0.0 --port 49999 --workers 1 --no-access-log --no-use-colors --timeout-keep-alive 640
